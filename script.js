@@ -19,6 +19,37 @@ if (mobileHomepage) {
   document.head.appendChild(mobileHomepageStyle);
 }
 
+// Phones: the Search, Get Involved and Facebook buttons are painted into the header picture.
+// Lay invisible tappable links over them so they work. Positions are % of the picture.
+if (mobileHomepage && hero && !hero.querySelector('.hero-phone-links')) {
+  const spots = document.createElement('nav');
+  spots.className = 'hero-phone-links';
+  spots.setAttribute('aria-label', 'Useful links');
+  spots.style.cssText = 'position:absolute;inset:0;z-index:9;pointer-events:none';
+  const place = (el, left, width) => {
+    el.style.cssText = `position:absolute;top:1%;height:17%;left:${left}%;width:${width}%;display:block;` +
+      'pointer-events:auto;background:transparent;border:0;padding:0;margin:0;cursor:pointer;' +
+      'font-size:0;color:transparent;-webkit-tap-highlight-color:rgba(122,31,31,.15)';
+    spots.appendChild(el);
+  };
+  const search = document.createElement('button');
+  search.type = 'button';
+  search.textContent = 'Search';
+  search.addEventListener('click', () => document.querySelector('.search-toggle')?.click());
+  place(search, 62.5, 11.2);
+  const involved = document.createElement('a');
+  involved.href = 'get-involved.html';
+  involved.textContent = 'Get Involved';
+  place(involved, 74.2, 13.5);
+  const facebook = document.createElement('a');
+  facebook.href = 'https://www.facebook.com/groups/872721351232099/';
+  facebook.target = '_blank';
+  facebook.rel = 'noopener noreferrer';
+  facebook.textContent = 'Facebook';
+  place(facebook, 88.2, 11.8);
+  hero.appendChild(spots);
+}
+
 // Keep the approved 22 August hero visible as a fallback on larger screens only.
 if (!mobileHomepage && hero) {
   hero.style.setProperty('background-image', "url('assets/heritage-landscape.png')", 'important');
