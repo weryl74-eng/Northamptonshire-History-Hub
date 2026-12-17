@@ -33,3 +33,50 @@ Supplied via the NHN Get Involved form, 15 Nov 2026, with permission confirmed b
 Northamptonshire Archives and Heritage Service (Archives & Resources page, archives card, November 2026)
 Photo courtesy of Northamptonshire Archives and Heritage Service (their social media profile picture)
 Supplied by Angharad Turner, Collections Officer, by email 18 Nov 2026, with permission to use it on the website.
+
+----------------------------------------------------------------
+IMAGES ON LIVE PAGES WITH NO RECORDED SOURCE OR PERMISSION
+Added 17 December 2026 after a website check. Nothing below is confirmed yet.
+Fill in the source, owner and permission for each, then move it up into the list above.
+----------------------------------------------------------------
+
+Timeline illustrations (homepage timeline cards: Prehistory, Roman, Anglo-Saxon, Medieval, Tudor and Stuart, Georgian and Victorian, Northamptonshire Today)
+Files: the seven timeline card pictures in the assets folder (now .jpg)
+Source: made with Gemini (Google's AI image tool), as confirmed by Cheryl on 17 December 2026. They are AI-generated illustrations, not historical images, and should be labelled that way on the site.
+Permission/licence: check Google's current terms for using Gemini images before relying on them
+
+Delapre Abbey Christmas picture (homepage, Featured What's On card)
+File: assets/delapre-abbey-christmas.jpg
+Source: NOT RECORDED. Check who owns it before keeping it, or use Delapre Abbey's own permitted image.
+Permission/licence: TO CONFIRM
+
+Northamptonshire Natural History Society card picture (Archives and Resources page)
+File: assets/Natural History.png
+Source: the page says it was supplied by the Society. Date, who supplied it and permission not recorded.
+Permission/licence: TO CONFIRM
+
+Northamptonshire Family History Society logo (Archives and Resources page)
+File: assets/nfhs-logo.png
+Source: the Society's logo. Where it came from and permission not recorded.
+Permission/licence: TO CONFIRM
+
+Great Addington History card picture (Archives and Resources page)
+File: assets/Great Addington.webp
+Source: the page says it was supplied by Great Addington History. Date, who supplied it and permission not recorded.
+Permission/licence: TO CONFIRM
+
+Duston History Society display at the 2026 council fun day (Archives and Resources page)
+File: assets/duston-fun-day-2026.jpg
+Source: photographer not recorded.
+Permission/licence: TO CONFIRM
+
+Discover Alone card picture (Archives and Resources page)
+Loaded directly from discoveralone.com (not stored on our site).
+Permission/licence: TO CONFIRM, or replace with text or a logo they have approved.
+
+Jack Preston photo (not currently used on any page)
+File: Jack Preston.jpg (in the main folder)
+Source and permission: NOT RECORDED. Do not use until confirmed.
+
+Richard Blacklee photo
+Credit wording still to be confirmed with Richard (see entry above).
